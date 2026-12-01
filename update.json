@@ -1,17 +1,17 @@
 {
-  "version": "0.13.1",
-  "tag": "v0.13.1",
-  "published": "2026-11-28T21:48:51-08:00",
-  "notes": "关闭窗口不再退出：点 × 收到任务栏右下角托盘，录制不中断；点托盘图标打开，右键「退出 NeuroBench」才真正退出（录制中先问）。程序已在运行时再次打开会唤出原窗口，不会开第二份抢头环。",
+  "version": "0.13.2",
+  "tag": "v0.13.2",
+  "published": "2026-12-01T01:42:00-08:00",
+  "notes": "贴合判定更准：耳后收到的电源干扰（50/60 Hz）很大、但滤掉以后信号干净、和另一侧一致时，不再标红；悬空和没贴好的仍然标红。头环漏传的几个样本改用更准的办法补（以前补出的尖波会把 α、β 算高），实时、回看、训练、睡眠都用同一套。旧录制会自动按新算法重算；α、β 数值和以前不能直接比，睡眠分期也可能变，旧的指标校验建议重做。",
   "launcher": 1,
   "package": {
-    "path": "releases/neurobench-0.13.1.zip",
-    "sha256": "150b74eef0a4658943ac7eb7d37f090b3ba990cf02ad910c450e21c756dc4cb8",
-    "size": 429012
+    "path": "releases/neurobench-0.13.2.zip",
+    "sha256": "203c9c84b71259b21d255e72b7a9560ae6468cd56b0828bfaada611c1cf325c2",
+    "size": 432127
   },
   "installer": {
-    "path": "releases/NeuroBench_v0.13.1.zip",
-    "sha256": "c42868069930775f53566b7c21db02aeffee54a2bc79f600f8e2a39a85a89945"
+    "path": "releases/NeuroBench_v0.13.2.zip",
+    "sha256": "a1934ee8b08b716a369041313e89727cd71e14f2ffea7506336abc6b35c2163b"
   },
   "requirements_sha256": "4fc812cd127b258d52aae998991bc15780ab7e9ca94461b6bed755f109dc2b64"
 }
