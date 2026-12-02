@@ -1,14 +1,14 @@
 {
-  "version": "0.13.2",
-  "versionCode": 4,
-  "notes": "修好顶栏：新手机（Android 15）上页面被状态栏遮住、点不到“连接”的问题；旧系统上连接面板打不开的问题也修了。和电脑版 0.13.2 对齐：头环漏传的样本改用更准的办法补；耳后电源干扰大但信号干净时不再标红，实时贴合判定用和电脑版相同的滤波，少误报“动作干扰”。旧录制会自动重算，α、β 数值和以前不能直接比。",
-  "published": "2026-12-01T03:00:02-08:00",
-  "sha256": "ea5699b7dc45aa50b972bf70085e02f071af21b645c31a8778c6281eb39e0c6e",
-  "size": 2265661,
+  "version": "0.13.3",
+  "versionCode": 5,
+  "notes": "修好解码：以前把头环每个状态包后面跟着的脑电、头动和心率数据整段丢掉了（约 0.2–1% 的脑电），再用直线补上；现在一个不丢，补点只用在真正蓝牙丢包的地方。手机上的旧录制会自动按新解码重算，数值和以前略有不同（约 0.1 dB）。",
+  "published": "2026-12-01T19:11:40-08:00",
+  "sha256": "ed5505d7d9da266235fb1921f9d572ad07b10bd48136b7e65ebc475c3b16ef7a",
+  "size": 2266604,
   "cert_fp_sha256": "d7b2b2be1c41fdc1502a5552ad3e118c73710b77b78a2342c91b36a31a332e50",
-  "build_run": "https://github.com/zsxlh/neurobench-android/actions/runs/46630954954",
+  "build_run": "https://github.com/zsxlh/neurobench-android/actions/runs/46794425747",
   "apk_urls": [
-    "https://raw.githubusercontent.com/zsxlh/neurobench/main/releases/android/NeuroBench-android-0.13.2.apk",
-    "https://cdn.jsdelivr.net/gh/zsxlh/neurobench@main/releases/android/NeuroBench-android-0.13.2.apk"
+    "https://raw.githubusercontent.com/zsxlh/neurobench/main/releases/android/NeuroBench-android-0.13.3.apk",
+    "https://cdn.jsdelivr.net/gh/zsxlh/neurobench@main/releases/android/NeuroBench-android-0.13.3.apk"
   ]
 }
