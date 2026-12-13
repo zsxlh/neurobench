@@ -1,14 +1,14 @@
 {
-  "version": "0.13.3",
-  "versionCode": 5,
-  "notes": "修好解码：以前把头环每个状态包后面跟着的脑电、头动和心率数据整段丢掉了（约 0.2–1% 的脑电），再用直线补上；现在一个不丢，补点只用在真正蓝牙丢包的地方。手机上的旧录制会自动按新解码重算，数值和以前略有不同（约 0.1 dB）。",
-  "published": "2026-12-01T19:11:40-08:00",
-  "sha256": "ed5505d7d9da266235fb1921f9d572ad07b10bd48136b7e65ebc475c3b16ef7a",
-  "size": 2266604,
+  "version": "0.14.0",
+  "versionCode": 6,
+  "notes": "冥想和神经反馈改成交替对照（和电脑版 0.14 相同）：每轮一段练、一段不练，谁先谁后开始前抽签，结果看“练的段减不练的段”，并告诉你假如人没变会落在什么范围；有效轮满 6 轮才给检验，不够只描述。锁屏可用：换段提示音、语音和段落标记由后台按时发出，锁屏也照常练完（锁屏时没有实时反馈，结果里会写明）。以前的“平静 %”“达标 %”不再当成绩，旧记录标“旧算法”；「今天」去掉了平静占比，「趋势」可以看“冥想段减休息段”。建议戴好头环后先等几分钟再开始练习。",
+  "published": "2026-12-12T19:17:00-08:00",
+  "sha256": "293d038750012802a373e923c824b6d34dda77d5cdc7d000c03a3df838711334",
+  "size": 2291786,
   "cert_fp_sha256": "d7b2b2be1c41fdc1502a5552ad3e118c73710b77b78a2342c91b36a31a332e50",
-  "build_run": "https://github.com/zsxlh/neurobench-android/actions/runs/46794425747",
+  "build_run": "https://github.com/zsxlh/neurobench-android/actions/runs/49060132778",
   "apk_urls": [
-    "https://raw.githubusercontent.com/zsxlh/neurobench/main/releases/android/NeuroBench-android-0.13.3.apk",
-    "https://cdn.jsdelivr.net/gh/zsxlh/neurobench@main/releases/android/NeuroBench-android-0.13.3.apk"
+    "https://raw.githubusercontent.com/zsxlh/neurobench/main/releases/android/NeuroBench-android-0.14.0.apk",
+    "https://cdn.jsdelivr.net/gh/zsxlh/neurobench@main/releases/android/NeuroBench-android-0.14.0.apk"
   ]
 }
