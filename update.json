@@ -1,17 +1,17 @@
 {
-  "version": "0.14.0",
-  "tag": "v0.14.0",
-  "published": "2026-12-11T08:55:05-08:00",
-  "notes": "冥想和神经反馈改成交替对照：每轮一段练、一段不练，先后抽签，结果看“练的段减不练的段”，并告诉你假如人没变会落在什么范围；以前的“平静 %”“达标 %”会被头环刚戴上的变化和开头那一分钟左右，不再当成绩。修好解码：以前把头环状态包后面的脑电、头动和心率数据丢掉再用直线补，现在一个不丢。建议戴好头环后先等几分钟再开始练习。",
+  "version": "0.14.1",
+  "tag": "v0.14.1",
+  "published": "2026-12-15T05:23:58-08:00",
+  "notes": "录完自动打包、导出和诊断包不再放桌面，改放到程序目录下的 recordings\\packages 文件夹（打包后会在资源管理器里选中它）。",
   "launcher": 1,
   "package": {
-    "path": "releases/neurobench-0.14.0.zip",
-    "sha256": "2296bbd660531e4db1039a0a15c1c41ce028306f58499f95b783edb1ad76d1bd",
-    "size": 444908
+    "path": "releases/neurobench-0.14.1.zip",
+    "sha256": "20c045870eb2a639e9fcf4fbc9442b954f462fac7a4b8dd3355284d791af308a",
+    "size": 444953
   },
   "installer": {
-    "path": "releases/NeuroBench_v0.14.0.zip",
-    "sha256": "117b24aa2a34fb25374293e616dbf36b83bb60d2459467c2039d5d3ecc7413ba"
+    "path": "releases/NeuroBench_v0.14.1.zip",
+    "sha256": "7c8cc797ca35a750bc9497011604c74ddb4aafcff47e8edfbdb3210929bbf40a"
   },
   "requirements_sha256": "4fc812cd127b258d52aae998991bc15780ab7e9ca94461b6bed755f109dc2b64"
 }
